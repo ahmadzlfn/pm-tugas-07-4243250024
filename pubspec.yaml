@@ -1,0 +1,21 @@
+name: pm_tugas_07_4243250024
+description: Aplikasi Planner Tugas Kuliah dengan State Management (Tugas Rutin 7 Pemrograman Mobile).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  go_router: ^14.8.1
+  provider: ^6.1.5+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
